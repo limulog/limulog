@@ -1,16 +1,13 @@
-## Hi there 👋
+ <p align="center">
+  <img src="https://github.com/user-attachments/assets/63d916fd-05c5-46cb-ad2a-b2605a568ff3" width="100%" alt="LimoLog Banner" />
+</p>
 
-<!--
-**limulog/limulog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">I don't have it all figured out. That's kind of the point.</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  Trying, failing, figuring things out, and probably getting into something unexpected.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Welcome to <strong>LimoLog.</strong> 🍋
+</p>
